@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunup Café &amp; Kitchen | Sample template</title>
+    <meta name="description" content="Sample restaurant and café website template. Fictional business." />
+    <link rel="icon" type="image/svg+xml" href="./logo/favicon.svg" />
+      <script data-init>
+      (function () {
+        try {
+          var q = new URLSearchParams(location.search);
+          var th = q.get("theme") || localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+          var lg = q.get("lang") || localStorage.getItem("lang") || "en";
+          var d = document.documentElement;
+          if (th === "dark") d.classList.add("dark");
+          d.lang = lg; d.dir = lg === "ar" ? "rtl" : "ltr";
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
