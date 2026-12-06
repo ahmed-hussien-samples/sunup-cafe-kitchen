@@ -1,22 +1,27 @@
-# Sunup Café & Kitchen (restaurant and café template)
+# Sunup Cafe — sample template
 
-Sample website template. Everything about the business is fictional. Photos are real and openly licensed (see CREDITS.md).
+A cafe and kitchen site rebuilt as a real Next.js app with its own design system.
 
-Stack: Vite, React, TypeScript, Tailwind CSS 3, shadcn/ui-style components (Radix primitives under `src/kit/ui`).
+## Design system
+- **Type:** Schibsted Grotesk for headings and prices, Instrument Sans for body, IBM Plex Sans Arabic for Arabic.
+- **Palette:** espresso #2a1c16, cream #fbf3e6, paprika #d8402a. No gradients except the hero scrim.
+- **Shape:** 10px cards, pill buttons and chips, a square red price tag, a small green open-now dot.
+- **Layout:** full-bleed photo hero with the headline on the bottom edge; a three-cell hours strip; three bake cards; a tabbed menu that filters in place; a split kitchen section with ruled facts; an espresso quote band; a red CTA block.
+- **Motion:** button and link colour changes only.
 
-## Run
-    npm install
-    npm run dev       # local preview
-    npm run build     # static output in dist/ (deploy to any free static host)
+## Stack
+- Next.js 16 (App Router, Turbopack) + React 19 + TypeScript, no UI library.
+- `/en` and `/ar` real routes, RTL through logical properties.
+- Theme: `dark` class on `<html>`, persisted as `sunup-theme`, `?theme=dark` supported.
+- Static-exportable with `NEXT_OUTPUT=export`; no server actions and no runtime writes.
 
-Preview a state with URL params: `?lang=ar&theme=dark`.
+## Pages
+Home, menu, kitchen/about, visit with hours, address and table booking, credits. English and Arabic.
 
-## Customise for a client
-- Brand, copy, menu, hours: `src/template/content.ts` and `src/template/App.tsx` (every string has `en` and `ar`).
-- Colours: CSS variables in `src/index.css` (`:root` light, `.dark` dark). Solid colours only.
-- Logo: `src/template/Logo.tsx` and `public/logo/` (SVG, light and dark). Concept: a half-disc sun rising over a bowl-shaped half-disc on a saucer line.
-- Photos: edit `images.json`, run `npm run images`. This re-downloads from Wikimedia Commons and rewrites `CREDITS.md` and `src/credits.json`, so credits stay in sync. Replace with client photos before launch and remove the credits that no longer apply.
-- Forms are front-end only and send nothing. Connect a real form service on delivery.
-- Remove the sample banner (`SampleBanner` in App.tsx) before going live for a real client.
+## Local
+```
+npm install
+npm run dev
+```
 
-Not included: map embed, online ordering, payments, backend.
+Copy lives in `lib/content.ts` as bilingual pairs. Cafe, menu, prices and reviews are fictional; photographs are openly licensed and typefaces are SIL OFL.
