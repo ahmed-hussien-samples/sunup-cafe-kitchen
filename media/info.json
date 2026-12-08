@@ -1,0 +1,19 @@
+{
+  "title_en": "Sunup Cafe Kitchen",
+  "title_ar": "مقهى ومطبخ صَن أب",
+  "summary_en": "Cafe and kitchen site with a tabbed menu, opening hours, visit details and table booking, in English and Arabic.",
+  "summary_ar": "موقع مقهى ومطبخ بقائمة طعام بتبويبات ومواعيد عمل وتفاصيل زيارة وحجز طاولة، بالإنجليزي والعربي.",
+  "technologies": [
+    "Next.js 16 (App Router, Turbopack)",
+    "React 19",
+    "TypeScript",
+    "Tailwind CSS 3",
+    "Hand-written design tokens"
+  ],
+  "live_url": "https://sunup-cafe.surge.sh/en/",
+  "cover": "media/cover.jpg",
+  "date": "2026-12",
+  "description_en": "A cafe and kitchen site with a full-bleed photo hero, a three-cell hours strip, bake cards, a tabbed menu that filters in place, a kitchen section with ruled facts, and a visit page with a table booking form. English and Arabic routes with right-to-left support. The cafe, its menu, prices and reviews are placeholder content.",
+  "description_ar": "موقع مقهى ومطبخ بهيرو بصورة كبيرة وشريط مواعيد بتلات خلايا وكروت مخبوزات وقائمة طعام بتبويبات بتفلتر في نفس الصفحة وقسم عن المطبخ ببيانات مفصولة بخطوط وصفحة زيارة بنموذج حجز طاولة. مسارات إنجليزي وعربي بدعم الاتجاه من اليمين للشمال. المقهى والمنيو والأسعار والتقييمات محتوى مؤقت.",
+  "repository": "https://github.com/ahmed-hussien-samples/sunup-cafe-kitchen"
+}
